@@ -1,0 +1,278 @@
+{
+  "config": {
+    "apiKey": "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",
+    "botToken": "8573277643:AAEplhJPatXeum_JuahIgk9V5uk0o6Uedx8",
+    "chatId": "5086807214",
+    "provider": "openai"
+  },
+  "logs": [
+    {
+      "timestamp": "2:03:07 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:03:07 PM",
+      "message": "Agent initialized with OpenAI API",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:03:07 PM",
+      "message": "Telegram Bot initialized and polling started",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:02:08 PM",
+      "message": "Sent response: \"Hey! How can I assist you today?...\"",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:02:07 PM",
+      "message": "Received message: \"yo\"",
+      "type": "info"
+    },
+    {
+      "timestamp": "2:02:03 PM",
+      "message": "Sent response: \"Hello! How can I assist you today?...\"",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:02:02 PM",
+      "message": "Received message: \"/start\"",
+      "type": "info"
+    },
+    {
+      "timestamp": "2:01:46 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:01:46 PM",
+      "message": "Agent initialized with OpenAI API",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:01:46 PM",
+      "message": "Telegram Bot initialized and polling started",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:00:00 PM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "1:59:37 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:59:37 PM",
+      "message": "Agent initialized with OpenAI API",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:59:37 PM",
+      "message": "Telegram Bot initialized and polling started",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:59:37 PM",
+      "message": "Telegram Bot stopped",
+      "type": "info"
+    },
+    {
+      "timestamp": "1:57:40 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:57:40 PM",
+      "message": "Agent initialized with OpenAI API",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:57:40 PM",
+      "message": "Telegram Bot initialized and polling started",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:55:34 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:55:34 PM",
+      "message": "Agent initialized with openai API",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:55:34 PM",
+      "message": "Telegram Bot initialized and polling started",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:40:43 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:36:49 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:35:30 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "10:00:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "9:56:53 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "9:30:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "9:20:59 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "9:00:49 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "8:06:28 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "7:12:18 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "6:32:14 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "5:38:11 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "4:43:47 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "4:00:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "3:30:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "3:00:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "2:49:09 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "2:00:00 AM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "1:54:52 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "1:00:44 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "12:04:22 AM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "11:36:24 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "11:00:00 PM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "10:59:13 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "10:40:18 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "9:46:09 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "9:00:00 PM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    },
+    {
+      "timestamp": "8:51:56 PM",
+      "message": "Cron jobs initialized",
+      "type": "success"
+    },
+    {
+      "timestamp": "8:00:00 PM",
+      "message": "Running scheduled task: sync_models",
+      "type": "system"
+    }
+  ],
+  "skills": [
+    {
+      "id": "web-search",
+      "status": "active"
+    },
+    {
+      "id": "code-interpreter",
+      "status": "active"
+    },
+    {
+      "id": "image-gen",
+      "status": "inactive"
+    },
+    {
+      "id": "telegram-handler",
+      "status": "active"
+    }
+  ]
+}
